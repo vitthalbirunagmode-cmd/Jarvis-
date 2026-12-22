@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">JARVIS AI</string>
+    <string name="nav_hud">Core</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_tools">Device</string>
+    <string name="nav_creator">Creator</string>
+    <string name="nav_security">Security</string>
+    <string name="firebase_preview_notice">Sample AI Mode: Live Gemini AI &amp; AI image synthesis require enabling Firebase AI Logic.</string>
+    <string name="confirm_action_title">Security Confirmation Required</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm &amp; Proceed</string>
+</resources>
